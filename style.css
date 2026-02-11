@@ -1,0 +1,77 @@
+/* Main background */
+.stApp {
+    background-color: #f5f3ff !important;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg,#6d28d9,#4c1d95) !important;
+}
+section[data-testid="stSidebar"] * {
+    color: white !important;
+    font-weight: 500;
+}
+
+/* Remove Streamlit grey highlight from headers */
+h1, h2, h3, h4, h5 {
+    background: none !important;
+    color: #4c1d95 !important;
+}
+
+/* Dataset preview table text fix */
+[data-testid="stDataFrame"] * {
+    color: #111827 !important;
+}
+
+/* Title Card */
+.title-box {
+    background:white;
+    padding:40px;
+    border-radius:18px;
+    box-shadow:0px 10px 30px rgba(0,0,0,0.15);
+}
+
+.title-box h1 {
+    color:#6d28d9 !important;
+    font-weight:800;
+}
+
+.title-box p {
+    color:#374151 !important;
+    font-size:18px;
+}
+
+/* Buttons */
+.stButton>button {
+    background: linear-gradient(90deg,#7c3aed,#9333ea) !important;
+    color:white !important;
+    height:60px;
+    border-radius:14px;
+    font-size:18px;
+    border:none;
+}
+
+.stButton>button:hover {
+    background: linear-gradient(90deg,#6d28d9,#7e22ce) !important;
+}
+
+/* Section Cards */
+.loan-section {
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    margin-top:25px;
+    box-shadow:0px 8px 25px rgba(0,0,0,0.08);
+    color:#111827 !important;
+    font-size:18px;
+}
+
+/* Slider labels fix */
+label, .stSlider label {
+    color: white !important;
+}
+
+/* Subheaders fix */
+.css-10trblm {
+    color:#4c1d95 !important;
+}
